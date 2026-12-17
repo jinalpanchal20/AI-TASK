@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f7fb"
+textColor = "#191919"
+borderColor = "#dfe5ec"
+baseRadius = "10px"
+blueColor = "#257de0"
+[browser]
+gatherUsageStats = false
+[server]
+address = "localhost"
+maxUploadSize = 25
+showEmailPrompt = false

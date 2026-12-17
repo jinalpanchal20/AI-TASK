@@ -1,0 +1,82 @@
+[
+  {
+    "message_id": "<demo-001@sunrisebeverages.example>",
+    "from_name": "Anita Deshmukh",
+    "from_email": "anita@sunrisebeverages.example",
+    "subject": "Quotation for automatic wrap around labelling machine",
+    "hours_ago": 5,
+    "body": "Dear Sir,\n\nWe are a juice manufacturer and need an automatic wrap around labelling machine for 200 ml and 500 ml round PET bottles. Required output is about 120 bottles per minute.\n\nPlease send your quotation with technical details.\n\nRegards,\nAnita Deshmukh\nSunrise Beverages Pvt Ltd\nPune, India\nMobile: +91 90000 00101"
+  },
+  {
+    "message_id": "<demo-002@medicareformulations.example>",
+    "from_name": "Rakesh Nair",
+    "from_email": "rakesh.nair@medicareformulations.example",
+    "subject": "URGENT - labelling machine breakdown, production stopped",
+    "hours_ago": 2,
+    "body": "Hello,\n\nOur sticker labelling machine has a breakdown since this morning. The label web keeps breaking and production has stopped completely. Please send a service engineer immediately.\n\nModel: DEMO-LX100\nSerial No: LX100-2291\n\nRegards,\nRakesh Nair\nMedicare Formulations Ltd\nIndia\nPhone: +91 90000 00102"
+  },
+  {
+    "message_id": "<demo-003@gulfoils.example>",
+    "from_name": "Omar Al Farsi",
+    "from_email": "omar@gulfoils.example",
+    "subject": "Spare parts required - label sensor and rubber roller",
+    "hours_ago": 26,
+    "body": "Dear Team,\n\nWe need the following spare parts for our labelling machine:\n1. Label gap sensor - 2 nos\n2. Rubber pressing roller - 1 no\n\nPlease confirm availability and price.\n\nBest regards,\nOmar Al Farsi\nGulf Edible Oils LLC\nMuscat, Oman\nTel: +968 9000 0103"
+  },
+  {
+    "message_id": "<demo-004@brightcosmetics.example>",
+    "from_name": "Accounts Bright Cosmetics",
+    "from_email": "accounts@brightcosmetics.example",
+    "subject": "GST mismatch in invoice DEMO-INV-118",
+    "hours_ago": 30,
+    "body": "Dear Accounts Team,\n\nThe GST amount on invoice DEMO-INV-118 does not match our purchase records. Please check and send a corrected invoice or a credit note so that we can release the payment.\n\nRegards,\nSneha Kulkarni\nBright Cosmetics\nIndia"
+  },
+  {
+    "message_id": "<demo-005@studentmail.example>",
+    "from_name": "David Muller",
+    "from_email": "david.muller@studentmail.example",
+    "subject": "Company brochure",
+    "hours_ago": 50,
+    "body": "Hello,\n\nCould you please share your product catalogue? I would like to know more about the types of packaging equipment you offer. There is no hurry, this is not urgent.\n\nThanks,\nDavid Muller\nGermany"
+  },
+  {
+    "message_id": "<demo-006@mailbox.example>",
+    "from_name": "",
+    "from_email": "info2231@mailbox.example",
+    "subject": "Regarding last discussion",
+    "hours_ago": 8,
+    "body": "Sir, as discussed please do the needful and revert back at the earliest convenience."
+  },
+  {
+    "message_id": "<demo-007@nairobiwaters.example>",
+    "from_name": "Grace Wanjiru",
+    "from_email": "grace@nairobiwaters.example",
+    "subject": "Ready to order shrink sleeve machine",
+    "hours_ago": 3,
+    "body": "Hi,\n\nOur budget is approved and we are ready to place the order for one shrink sleeve applicator machine for our 1 litre water bottles. Please send the proforma invoice and let me know the next steps.\n\nKind regards,\nGrace Wanjiru\nNairobi Springs Waters\nKenya\nWhatsApp: +254 700 000107"
+  },
+  {
+    "message_id": "<demo-008@colombofoods.example>",
+    "from_name": "Nimal Perera",
+    "from_email": "nimal@colombofoods.example",
+    "subject": "Urgent spare part - servo motor",
+    "hours_ago": 6,
+    "body": "Dear Sir,\n\nWe urgently need a replacement servo motor and a timing belt spare for our labeller. Our spare stock is finished and we cannot risk running without it.\n\nThanks and regards,\nNimal Perera\nColombo Foods\nSri Lanka\nMobile: +94 70 000 0108"
+  },
+  {
+    "message_id": "<demo-009@zenithchemicals.example>",
+    "from_name": "Zenith Accounts",
+    "from_email": "finance@zenithchemicals.example",
+    "subject": "Payment advice and ledger request",
+    "hours_ago": 20,
+    "body": "Dear Sir/Madam,\n\nWe have released the payment against your last invoice. Please confirm the receipt and share our ledger for this financial year, including the TDS entries.\n\nRegards,\nImran Shaikh\nZenith Chemicals"
+  },
+  {
+    "message_id": "<demo-010@delhidairy.example>",
+    "from_name": "Pooja Arora",
+    "from_email": "pooja@delhidairy.example",
+    "subject": "Smoke and burning smell from machine panel",
+    "hours_ago": 1,
+    "body": "Hello,\n\nThere is smoke and a burning smell coming from the electrical panel of our labelling machine. One operator got a shock. We have kept the machine closed. This is a serious complaint, please have your service team call me.\n\nPooja Arora\nCapital Dairy Foods\nPhone: +91 90000 00110"
+  }
+]
